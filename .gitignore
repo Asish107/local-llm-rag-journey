@@ -1,0 +1,14 @@
+# Virtual Environment
+ollama_env/bin/
+ollama_env/include/
+ollama_env/lib/
+ollama_env/pyvenv.cfg
+__pycache__/
+
+# Database & History
+ollama_env/chroma_db/
+ollama_env/chat_history.json
+
+# System
+.DS_Store
+.idea/
