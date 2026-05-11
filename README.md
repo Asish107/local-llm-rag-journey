@@ -31,6 +31,11 @@ This repository documents my step-by-step journey of learning how to build local
   - **Retrieval:** When the user asks a question, it searches the database for the top 3 most relevant past interactions.
   - **Augmentation & Generation:** Injects those retrieved snippets directly into the system prompt, allowing Llama 3.2 to answer with perfect recall of past concepts.
 
+### 7. Full Document Summarization Web App: `day-2/streamlit_app.py`
+- **Concept:** Web UI & Context Window Overrides.
+- **What it does:** Introduces **Streamlit** to create a clean web application interface for uploading files (`.txt`, `.csv`, `.xlsx`, `.pdf`). 
+- **AI Integration:** For PDFs, it extracts the full text using `pypdf` and features an "AI Summarizer" button. It demonstrates how to override the LLM's default memory limit (passing `num_ctx: 16000` to Ollama) so that Llama 3.2 can ingest an entire 11-page document in a single prompt and generate a high-level bulleted summary without using RAG.
+
 ---
 
 ## 🛠️ Tech Stack
